@@ -283,6 +283,7 @@ properties:
           - marvell,98dx3236-smp
           - marvell,mmp3-smp
           - mediatek,mt6589-smp
+          - mediatek,mt7629-smp
           - mediatek,mt81xx-tz-smp
           - qcom,gcc-msm8660
           - qcom,kpss-acc-v1
