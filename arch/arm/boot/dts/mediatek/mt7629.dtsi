@@ -22,7 +22,7 @@
 	cpus {
 		#address-cells = <1>;
 		#size-cells = <0>;
-		enable-method = "mediatek,mt6589-smp";
+		enable-method = "mediatek,mt7629-smp";
 
 		cpu0: cpu@0 {
 			device_type = "cpu";
@@ -118,6 +118,11 @@
 			interrupt-controller;
 			#interrupt-cells = <3>;
 			interrupt-parent = <&gic>;
+		};
+
+		sramrom: syscon@10202000 {
+			compatible = "mediatek,mt7629-sramrom", "syscon";
+			reg = <0x10202000 0x1000>;
 		};
 
 		apmixedsys: syscon@10209000 {
